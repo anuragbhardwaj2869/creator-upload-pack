@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "creator-upload-pack"
+version = "0.1.0"
+description = "Generate a YouTube upload pack (titles, description, tags, hashtags, checklist) from a video topic"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Anurag Bhardwaj" }]
+keywords = ["youtube", "creator", "upload", "cli"]
+
+[project.scripts]
+creator-upload-pack = "creator_upload_pack.cli:main"
+
+[tool.setuptools]
+packages = ["creator_upload_pack"]
